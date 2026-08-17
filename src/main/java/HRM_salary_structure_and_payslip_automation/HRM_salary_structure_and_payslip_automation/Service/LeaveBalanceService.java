@@ -1,0 +1,12 @@
+package HRM_salary_structure_and_payslip_automation.HRM_salary_structure_and_payslip_automation.Service;
+
+
+import HRM_salary_structure_and_payslip_automation.HRM_salary_structure_and_payslip_automation.Entity.LeaveBalance;
+import HRM_salary_structure_and_payslip_automation.HRM_salary_structure_and_payslip_automation.Entity.User;
+import org.springframework.stereotype.Service;
+
+@Service
+public class LeaveBalanceService {
+
+
+}

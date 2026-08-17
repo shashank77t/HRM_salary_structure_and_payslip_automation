@@ -1,0 +1,11 @@
+package HRM_salary_structure_and_payslip_automation.HRM_salary_structure_and_payslip_automation.Repository;
+
+import HRM_salary_structure_and_payslip_automation.HRM_salary_structure_and_payslip_automation.Entity.LeavePolicy;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface LeavePolicyRepository extends JpaRepository<LeavePolicy,Long> {
+
+
+}

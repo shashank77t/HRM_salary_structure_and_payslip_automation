@@ -1,0 +1,31 @@
+package HRM_salary_structure_and_payslip_automation.HRM_salary_structure_and_payslip_automation.Entity;
+
+import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+
+@Entity
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class SalaryHistory {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+    @ManyToOne
+    private User user;
+    private BigDecimal basicSalary;
+    private BigDecimal hra;
+    private BigDecimal specialAllowance;
+    private BigDecimal grossSalary;
+    private BigDecimal pf;
+    private BigDecimal esi;
+    private BigDecimal professionalTax;
+    private BigDecimal netSalary;
+    private LocalDate effectiveFrom;
+    private LocalDate effectiveTo;
+}
